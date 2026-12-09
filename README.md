@@ -1,5 +1,9 @@
 # Generative Learning Academy · How an adaptive tutor chooses the next question
 
+## Try the Chrome demo
+
+[Download the Chrome MVP 0.14.7 observer preview (ZIP)](https://github.com/GSNDAnalytics/gla-agentic-tutoring/releases/download/v0.14.7-observer-preview/GLA-Chrome-MVP-0.14.7-observer-preview.zip). Extract the ZIP, open `chrome://extensions`, enable **Developer mode**, choose **Load unpacked**, and select the folder containing `manifest.json`.
+
 A learner says the slope between (1, 5) and (3, 9) is 4. They may have found the rise correctly and forgotten the run. How can a tutor check that hypothesis, offer a useful hint, and return the learner to the original goal?
 
 ## Product and scope
